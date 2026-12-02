@@ -1,0 +1,216 @@
+{
+  "list_url": "https://github.com/ayman726ebd-design/sermons-audio-2/releases/download/v1/list.json",
+  "base_url": "https://github.com/ayman726ebd-design/sermons-audio-2/releases/download/v1/",
+  "ext": "m4a",
+  "count": 26,
+  "sermons": [
+    {
+      "n": 1,
+      "title": "فضل يوم عرفة وبعض أحكام العيد",
+      "size": 9609274,
+      "duration": 2351.207,
+      "embedded_title": "فضل يوم عرفة وبعض أحكام العيد خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 2,
+      "title": "حب الصحابة لرسول الله",
+      "size": 7280011,
+      "duration": 1781.157,
+      "embedded_title": "حب الصحابة لرسول الله  خطبة الجمعة للشيخ الفاضل",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 3,
+      "title": "التسليم لقضاء الله وقدرة",
+      "size": 8730718,
+      "duration": 2136.19,
+      "embedded_title": "التسليم لقضاء الله وقدرة خطبة الجمعة للشيخ الفاضل",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 4,
+      "title": "عواقب الكذب في الدنيا والآخرة",
+      "size": 9055787,
+      "duration": 2215.002,
+      "embedded_title": "عواقب الكذب في الدنيا والآخرة خطبة للشيخ الفاضل",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 5,
+      "title": "تذكير الأنام بأضرار المعاصي والآثام",
+      "size": 9050245,
+      "duration": 2214.371,
+      "embedded_title": "تذكير الأنام بأضرار المعاصي والآثام خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 6,
+      "title": "الخطبة الرابعة من فضائل الأعمال الصالحة",
+      "size": 8678867,
+      "duration": 2123.511,
+      "embedded_title": "الخطبة الرابعة من فضائل الأعمال الصالحة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 7,
+      "title": "فضائل الأعمال الصالحة",
+      "size": 7759478,
+      "duration": 1898.51,
+      "embedded_title": "فضائل الأعمال الصالحة خطبة الجمعة للشيخ الفاضل",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 8,
+      "title": "الخطبة الثانية من فضائل الأعمال الصالحة",
+      "size": 8443015,
+      "duration": 2065.81,
+      "embedded_title": "الخطبة الثانية من فضائل الأعمال الصالحة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 9,
+      "title": "الخطبة السابعة من فضائل الأعمال الصالحة",
+      "size": 9324952,
+      "duration": 2281.592,
+      "embedded_title": "الخطبة السابعة من فضائل الأعمال الصالحة للشيخ الفاضل عبدالرزاق بن عبدالله الماوي",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 10,
+      "title": "الخطبة التاسعة من فضائل الأعمال الصالحة",
+      "size": 9737163,
+      "duration": 2382.483,
+      "embedded_title": "الخطبة التاسعة من فضائل الأعمال الصالحة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 11,
+      "title": "من فضائل الحج والعمرة",
+      "size": 9648534,
+      "duration": 2360.842,
+      "embedded_title": "خطبة الجمعة من فضائل الحج والعمرة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 12,
+      "title": "استغلال شهر رمضان خطبة الجمعة",
+      "size": 9683908,
+      "duration": 2369.48,
+      "embedded_title": "استغلال شهر رمضان خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 13,
+      "title": "الخطبة الثامنة عشر من السلسلة المختصرة في سيرة النبي العطرة",
+      "size": 8808789,
+      "duration": 2155.277,
+      "embedded_title": "الخطبة الثامنة عشر من السلسلة المختصرة في سيرة النبي العطرة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 14,
+      "title": "مكر الله بمن يمكر بعباده",
+      "size": 9789785,
+      "duration": 2395.37,
+      "embedded_title": "مكر الله بمن يمكر بعباده خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 15,
+      "title": "حقارة الدنيا خطبة الجمعة",
+      "size": 9525273,
+      "duration": 2330.657,
+      "embedded_title": "حقارة الدنيا خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 16,
+      "title": "حال السلف مع القرءان",
+      "size": 7887857,
+      "duration": 1929.88,
+      "embedded_title": "حال السلف مع القرءان خطبة الجمعة للشيخ الفاضل عبدالرزاق الماوي 10 رمضان 1447هـ",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 17,
+      "title": "فضل ذكر الله عز وجل",
+      "size": 10181640,
+      "duration": 2491.27,
+      "embedded_title": "فضل ذكر الله عز وجل خطبة الجمعة 24 رمضان /1447هـ",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 18,
+      "title": "العين حق وكيف نتحصن منها",
+      "size": 9931455,
+      "duration": 2430.039,
+      "embedded_title": "العين حق وكيف نتحصن منها خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 19,
+      "title": "الإبتلاء بالفقر والغنى",
+      "size": 9423884,
+      "duration": 2305.811,
+      "embedded_title": "الإبتلاء بالفقر والغنى خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 20,
+      "title": "مقتطف من خطبة الجمعة 1",
+      "size": 2720785,
+      "duration": 168.361,
+      "embedded_title": "مقتطف من خطبة الجمعة",
+      "title_inside_embedded": false
+    },
+    {
+      "n": 21,
+      "title": "من أخلاق النبي ﷺ",
+      "size": 8518953,
+      "duration": 2084.362,
+      "embedded_title": "من أخلاق النبي ﷺ خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 22,
+      "title": "موت الفجأة أخذتُ أسف",
+      "size": 8153820,
+      "duration": 1995.012,
+      "embedded_title": "موت الفجأة أخذتُ أسف خطبة الجمعة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 23,
+      "title": "مقتطف من خطبة الجمعة 2",
+      "size": 2438495,
+      "duration": 150.885,
+      "embedded_title": "مقتطف من خطبة الجمعة",
+      "title_inside_embedded": false
+    },
+    {
+      "n": 24,
+      "title": "الحسرة والندامة في يوم القيامة",
+      "size": 8045085,
+      "duration": 1968.402,
+      "embedded_title": "الحسرة والندامة في يوم القيامة",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 25,
+      "title": "القول الثمين في حفظ اليمين",
+      "size": 8156658,
+      "duration": 1995.686,
+      "embedded_title": "القول الثمين في حفظ اليمين خطبة الجمعة للشيخ الفاضل",
+      "title_inside_embedded": true
+    },
+    {
+      "n": 26,
+      "title": "المداومة والإستمرار على الأعمال سبب لرضى الرحمن",
+      "size": 7039610,
+      "duration": 1722.318,
+      "embedded_title": "المداومة والإستمرار على الأعمال سبب لرضى الرحمن",
+      "title_inside_embedded": true
+    }
+  ]
+}
